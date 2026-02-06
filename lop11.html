@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Nhật kí lớp 11</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <img src="img/logo.png" alt="Logo">
+        <span>Lưu bút ngày ra trường</span>
+    </div>
+
+    <nav>
+        <a href="home.html">Trang chủ</a>
+        <a href="lop10.html">Lớp 10</a>
+        <a href="lop11.html">Lớp 11</a>
+        <a href="lop12.html">Lớp 12</a>
+    </nav>
+</header>
+
+
+<div class="timeline-container">
+    <h1 class="timeline-title">Nhật kí năm lớp 11</h1>
+
+    <div class="timeline">
+
+        <!-- MỐC 1 -->
+        <div class="timeline-item left reveal">
+            <div class="content">
+                <span class="date">05/09/2025</span>
+                <h2>Lời dẫn</h2>
+                <img src="images/lop10-1.jpg">
+                <p>Lời dẫn </p>
+            </div>
+        </div>
+
+        <!-- MỐC 2 -->
+        <<div class="timeline-item right reveal">
+            <div class="content">
+                <span class="date">05/09/2025</span>
+                <h2>Lời dẫn</h2>
+                <img src="images/lop10-1.jpg">
+                <p>Lời dẫn </p>
+            </div>
+        </div>
+
+        <!-- MỐC 3 -->
+        <div class="timeline-item left reveal">
+            <div class="content">
+                <span class="date">05/09/2025</span>
+                <h2>Lời dẫn</h2>
+                <img src="images/lop10-1.jpg">
+                <p>Lời dẫn </p>
+            </div>
+        </div>
+
+        <!-- MỐC 4 -->
+        <div class="timeline-item right reveal">
+            <div class="content">
+                <span class="date">05/09/2025</span>
+                <h2>Lời dẫn</h2>
+                <img src="images/lop10-1.jpg">
+                <p>Lời dẫn </p>
+            </div>
+        </div>
+        <!-- Mốc 5-->
+        <div class="timeline-item left reveal">
+            <div class="content">
+                <span class="date">05/09/2025</span>
+                <h2>Lời dẫn</h2>
+                <img src="images/lop10-1.jpg">
+                <p>Lời dẫn </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2026 – K40 THPT Krông Bông
+</footer>
+
+<script>
+    // Animation khi cuộn
+    function revealOnScroll() {
+        const reveals = document.querySelectorAll(".reveal");
+
+        reveals.forEach(element => {
+            const windowHeight = window.innerHeight;
+            const elementTop = element.getBoundingClientRect().top;
+
+            if (elementTop < windowHeight - 100) {
+                element.classList.add("active");
+            }
+        });
+    }
+
+    window.addEventListener("scroll", revealOnScroll);
+</script>
+
+</body>
+</html>

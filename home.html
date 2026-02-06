@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Lưu bút ngày ra trường</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">
+        <img src="img/logo.png" alt="Logo">
+        <span>Lưu bút ngày ra trường</span>
+    </div>
+    <nav>
+        <a href="home.html">Trang chủ</a>
+        <a href="lop10.html">Lớp 10</a>
+        <a href="lop11.html">Lớp 11</a>
+        <a href="lop12.html">Lớp 12</a>
+        <a href="#">Liên hệ</a>
+    </nav>
+</header>
+
+<!-- BANNER -->
+<div class="banner">
+    <h1 span style="font-size: 60px;">Lưu bút 12A4<br>K40 THPT Krông Bông</h1>
+</div>
+
+<!-- CONTENT -->
+<div class="container" id="clb">
+
+    <a href="lop10.html" class="section">
+        <div class="text">
+            <h2>Lớp 10</h2>
+            <p>Giới thiệu 1</p>
+        </div>
+        <div class="image">
+            <img src="img/lop10.jpg">
+        </div>
+    </a>
+
+    <a href="lop11.html" class="section reverse">
+        <div class="text">
+            <h2>Lớp 11</h2>
+            <p>Giới thiệu 2</p>
+        </div>
+        <div class="image">
+            <img src="img/lop11.jpg">
+        </div>
+    </a>
+
+    <a href="lop12.html" class="section">
+        <div class="text">
+            <h2>Lớp 12</h2>
+            <p>Giới thiệu 3</p>
+        </div>
+        <div class="image">
+            <img src="img/lop12.jpg">
+        </div>
+    </a>
+
+</div>
+<script>
+function createLeaf() {
+    const leaf = document.createElement("img");
+    leaf.src = "img/leaf.png"; 
+    leaf.classList.add("leaf");
+
+    leaf.style.left = Math.random() * 100 + "vw";
+
+    const fallDuration = 5 + Math.random() * 5;
+    const swayDuration = 3 + Math.random() * 3;
+
+    leaf.style.animationDuration = fallDuration + "s, " + swayDuration + "s";
+
+    leaf.style.animationDelay = Math.random() * 5 + "s";
+
+    document.body.appendChild(leaf);
+}
+
+for (let i = 0; i < 15; i++) {
+    createLeaf();
+}
+</script>
+
+
+<footer>
+    © 2026 – K40 THPT Krông Bông
+</footer>
+
+</body>
+</html>
